@@ -13,7 +13,9 @@ Tecnologies used: HTML, CSS, PHP.
 ### Building
 STARTED PROJECT: jul, 2016.
 
-FULL PROJECT FINISHED DATE:  Ago, 20186.
+FULL PROJECT FINISHED DATE:  Ago, 2016.
+
+
 ----------------------
 
 @Contributers: IDELFRIDES JORGE | LUCAS GABRIEL
