@@ -9,7 +9,6 @@ This is not the compete project, this version is, maybe, 90% finished.
 
 Tecnologies used: HTML, CSS, PHP. 
 
------------
 
 ### Run
 STARTED PROJECT: 10th nov, 2017.
@@ -18,7 +17,6 @@ FIRST PART FINISHED DATE: 20th dece, 2018.
 
 FULL PROJECT FINISHED DATE:  20th dece, 2018..
 
-----------
 
 @Contributers: IDELFRIDES JORGE | LUCAS GABRIEL
 
